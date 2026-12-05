@@ -1,0 +1,208 @@
+{
+  "rule_metadata": {
+    "engine_version": "1.0.0",
+    "regulatory_framework": "ICMR-NIN 2024 Dietary Guidelines & WHO Nutrient Profile Model",
+    "scoring_algorithm": "Deductive Rule-Based Assessment (Base 100)"
+  },
+  "demographic_rules": [
+    {
+      "group": "Diabetics",
+      "risk_level": "High",
+      "nutrient_conditions": [
+        {"nutrient": "sugar", "operator": ">=", "value": 15.0, "reason": "High total sugar content (>15g/100g) causes severe postprandial hyperglycemia."},
+        {"nutrient": "added_sugars", "operator": ">=", "value": 5.0, "reason": "Contains added sugars which rapidly spike serum glucose."}
+      ],
+      "ingredient_triggers": [
+        "sugar",
+        "sucrose",
+        "liquid glucose",
+        "invert sugar syrup",
+        "invert sugar",
+        "high fructose corn syrup",
+        "maltodextrin",
+        "dextrose",
+        "refined wheat flour (maida)",
+        "corn syrup"
+      ],
+      "alert_title": "Glycemic Surge & Diabetes Risk",
+      "recommendation": "Strictly portion-control or avoid; high simple carbohydrates and glycemic load directly impair blood glucose control."
+    },
+    {
+      "group": "Hypertension Patients",
+      "risk_level": "High",
+      "nutrient_conditions": [
+        {"nutrient": "sodium", "operator": ">=", "value": 400.0, "reason": "Elevated sodium (>400mg/100g) drives vascular volume expansion and blood pressure spikes."},
+        {"nutrient": "salt", "operator": ">=", "value": 1.0, "reason": "High salt equivalent concentration (>1.0g/100g)."}
+      ],
+      "ingredient_triggers": [
+        "salt",
+        "table salt",
+        "sodium chloride",
+        "monosodium glutamate",
+        "msg",
+        "baking soda",
+        "sodium bicarbonate",
+        "ins 500",
+        "ins 500(ii)",
+        "ins 621",
+        "ins 211",
+        "sodium benzoate",
+        "sodium metabisulphite",
+        "ins 223"
+      ],
+      "alert_title": "Sodium Load & Hypertension Risk",
+      "recommendation": "Avoid regular consumption; high dietary sodium directly elevates systolic/diastolic blood pressure and arterial stiffness."
+    },
+    {
+      "group": "Heart Patients",
+      "risk_level": "High",
+      "nutrient_conditions": [
+        {"nutrient": "saturated_fat", "operator": ">=", "value": 5.0, "reason": "Elevated saturated fatty acids (>5g/100g) increase circulating LDL cholesterol."},
+        {"nutrient": "trans_fat", "operator": ">", "value": 0.1, "reason": "Trans fat (>0.1g/100g) is strongly atherogenic and induces systemic endothelial inflammation."},
+        {"nutrient": "sodium", "operator": ">=", "value": 500.0, "reason": "High sodium increases fluid retention and cardiac workload."}
+      ],
+      "ingredient_triggers": [
+        "palm oil",
+        "palmolein",
+        "hydrogenated vegetable oil",
+        "hydrogenated vegetable fat",
+        "vanaspati",
+        "interesterified vegetable fat",
+        "butter",
+        "lard"
+      ],
+      "alert_title": "Cardiovascular & Atherosclerosis Risk",
+      "recommendation": "Contraindicated for coronary artery disease patients due to saturated/trans fat content promoting arterial plaque progression."
+    },
+    {
+      "group": "Kidney Patients",
+      "risk_level": "High",
+      "nutrient_conditions": [
+        {"nutrient": "sodium", "operator": ">=", "value": 350.0, "reason": "Impaired renal filtration capacity cannot excrete excess sodium loads safely."}
+      ],
+      "ins_triggers": [
+        "INS 627",
+        "INS 631",
+        "INS 635",
+        "INS 339",
+        "INS 450",
+        "INS 202"
+      ],
+      "ingredient_triggers": [
+        "disodium guanylate",
+        "disodium inosinate",
+        "potassium sorbate",
+        "sodium phosphates",
+        "diphosphates"
+      ],
+      "alert_title": "Renal Strain & Uric Acid Accumulation",
+      "recommendation": "Contains high sodium, inorganic phosphates, or purine-metabolizing nucleotides (INS 627/631) that elevate uric acid and accelerate renal decline."
+    },
+    {
+      "group": "Children",
+      "risk_level": "High",
+      "nutrient_conditions": [
+        {"nutrient": "sugar", "operator": ">=", "value": 15.0, "reason": "Excessive sugar fuels childhood obesity, mood swings, and dental caries."}
+      ],
+      "ins_triggers": [
+        "INS 102",
+        "INS 110",
+        "INS 122",
+        "INS 124",
+        "INS 127",
+        "INS 950",
+        "INS 951",
+        "INS 954",
+        "INS 955",
+        "INS 282"
+      ],
+      "ingredient_triggers": [
+        "tartrazine",
+        "sunset yellow",
+        "carmoisine",
+        "ponceau 4r",
+        "caffeine",
+        "artificial sweetener",
+        "aspartame",
+        "acesulfame potassium",
+        "sucralose"
+      ],
+      "alert_title": "Pediatric Hyperactivity & Additive Advisory",
+      "recommendation": "Contains synthetic azo colors (e.g. Tartrazine, Sunset Yellow) or intense sweeteners clinically linked to behavioral hyperactivity and attention deficits in children."
+    },
+    {
+      "group": "Pregnant Women",
+      "risk_level": "High",
+      "nutrient_conditions": [
+        {"nutrient": "sodium", "operator": ">=", "value": 500.0, "reason": "High sodium exacerbates gestational edema and preeclampsia risk."}
+      ],
+      "ins_triggers": [
+        "INS 954",
+        "INS 951",
+        "INS 249",
+        "INS 250"
+      ],
+      "ingredient_triggers": [
+        "saccharin",
+        "sodium saccharin",
+        "aspartame",
+        "sodium nitrite",
+        "potassium nitrite",
+        "excess caffeine",
+        "caffeine"
+      ],
+      "alert_title": "Maternal & Fetal Health Warning",
+      "recommendation": "Contains artificial sweeteners (e.g. Saccharin which crosses placenta) or curing nitrites advised against during pregnancy."
+    },
+    {
+      "group": "Vegetarians",
+      "risk_level": "High",
+      "ins_triggers": [
+        "INS 631",
+        "INS 635",
+        "INS 120",
+        "INS 904",
+        "INS 471"
+      ],
+      "ingredient_triggers": [
+        "disodium inosinate",
+        "disodium 5'-inosinate",
+        "disodium 5'-ribonucleotides",
+        "gelatin",
+        "cochineal",
+        "carmine",
+        "shellac",
+        "rennet"
+      ],
+      "alert_title": "Dietary Preference (Non-Vegetarian / Animal Origin Concern)",
+      "recommendation": "Additives such as INS 631 (Disodium Inosinate) and INS 635 are frequently derived commercially from meat or fish tissues, unless explicitly certified microbial."
+    },
+    {
+      "group": "Obese Individuals",
+      "risk_level": "Medium",
+      "nutrient_conditions": [
+        {"nutrient": "energy", "operator": ">=", "value": 400.0, "reason": "Dense caloric concentration (>400 kcal/100g) promotes chronic energy surplus."},
+        {"nutrient": "total_fat", "operator": ">=", "value": 17.5, "reason": "High dietary lipid concentration."}
+      ],
+      "ingredient_triggers": [
+        "palm oil",
+        "sugar",
+        "high fructose corn syrup",
+        "vanaspati"
+      ],
+      "alert_title": "Caloric Density & Adiposity Concern",
+      "recommendation": "High calorie-to-nutrient ratio with low fiber satiety promotes overeating and weight gain."
+    },
+    {
+      "group": "Senior Citizens",
+      "risk_level": "Medium",
+      "nutrient_conditions": [
+        {"nutrient": "sodium", "operator": ">=", "value": 450.0, "reason": "Age-related arterial stiffness amplifies vascular sensitivity to sodium."},
+        {"nutrient": "saturated_fat", "operator": ">=", "value": 5.0, "reason": "Compromised vascular compliance requires low saturated fat intake."}
+      ],
+      "alert_title": "Geriatric Vascular & Metabolic Health",
+      "recommendation": "High sodium and saturated fats combined with low fiber exacerbate cardiovascular and digestive vulnerability in older adults."
+    }
+  ]
+}
+

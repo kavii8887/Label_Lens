@@ -1,0 +1,40 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Node / Frontend build artifacts
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+
+# Environment variables & secrets
+.env
+**/.env
+*.env.local
+!.env.example
+!**/.env.example
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Cached ML / OCR model weights (downloaded automatically at runtime)
+models/paddlex/
+backend/models/
+
+# Runtime generated outputs, reports & local complaint records
+backend/outputs/
+backend/reports/
+backend/complaints/
+complaints.db
+complaints_history.db
+database/complaints.db
+backend/database/complaints.db
+backend/database/complaints_history.db

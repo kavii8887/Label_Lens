@@ -1,0 +1,57 @@
+Subject: [URGENT] Regulatory Non-Compliance Complaint: {product_name} (FSSAI Lic: {fssai_license}) - Ref: {complaint_id}
+
+To:
+The Designated Officer / Central Licensing Authority,
+Food Safety and Standards Authority of India (FSSAI)
+Cc: Consumer Grievance Cell / National Consumer Helpline (NCH)
+
+Respected Sir / Madam,
+
+SUB: Formal Complaint regarding Non-Compliant / Misbranded Food Packaging – {product_name}
+
+I am formally lodging a regulatory complaint regarding statutory non-compliance observed on the packaging of "{product_name}", audited via the LabelLens Automated Food Label Auditing System.
+
+================================================================================
+A. PRODUCT IDENTIFICATION
+================================================================================
+• Product Name         : {product_name}
+• Brand / Manufacturer : {brand} / {manufacturer}
+• FSSAI License No.    : {fssai_license}
+• Batch / Lot Number   : {batch_number}
+• Manufacturing Date   : {mfg_date}
+• Expiry / Best Before : {exp_date}
+• Net Quantity         : {net_quantity}
+
+================================================================================
+B. SUMMARY OF STATUTORY VIOLATIONS DETECTED
+================================================================================
+{violation_summary}
+
+Specific Statutory Clauses Breached:
+{supporting_clauses}
+
+================================================================================
+C. PUBLIC HEALTH CONCERNS & VULNERABILITY ADVISORIES
+================================================================================
+{health_risks}
+
+================================================================================
+D. COMPLAINANT STATEMENT & GROUND EVIDENCE
+================================================================================
+{user_remarks}
+
+================================================================================
+E. ATTACHED EVIDENCE FILES
+================================================================================
+1. Complete Technical Audit Report (PDF format)
+2. Machine-readable OCR & Entity Extraction Data (JSON format)
+
+I respectfully request the Authority to initiate an inquiry under the Food Safety and Standards Act, 2006, and direct the Food Business Operator (FBO) to take immediate corrective measures.
+
+Thanking you.
+
+Yours faithfully,
+Complainant / Food Safety Auditor
+Tracking Reference: {complaint_id}
+Generated via LabelLens – AI Powered Food Label Auditor
+

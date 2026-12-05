@@ -1,0 +1,177 @@
+{
+  "reference_standard": "FSSAI Draft Front-of-Pack Labelling & WHO Regional Office Guidelines",
+  "basis": "Per 100g for solid food products, Per 100ml for liquid beverages",
+  "thresholds": {
+    "sugar": {
+      "nutrient_name": "Total Sugars",
+      "unit": "g",
+      "solid": {
+        "low": 5.0,
+        "medium": 15.0,
+        "high": 22.5
+      },
+      "liquid": {
+        "low": 2.5,
+        "medium": 7.5,
+        "high": 10.0
+      },
+      "risk_direction": "higher_is_worse",
+      "daily_reference_value": 50.0,
+      "health_concern": "Elevates risk of dental caries, insulin resistance, type 2 diabetes, obesity, and non-alcoholic fatty liver disease."
+    },
+    "added_sugars": {
+      "nutrient_name": "Added Sugars",
+      "unit": "g",
+      "solid": {
+        "low": 2.0,
+        "medium": 10.0,
+        "high": 15.0
+      },
+      "liquid": {
+        "low": 1.0,
+        "medium": 5.0,
+        "high": 7.5
+      },
+      "risk_direction": "higher_is_worse",
+      "daily_reference_value": 25.0,
+      "health_concern": "Free sugars provide empty calories and drive visceral adiposity and cardiovascular inflammation."
+    },
+    "sodium": {
+      "nutrient_name": "Sodium",
+      "unit": "mg",
+      "solid": {
+        "low": 120.0,
+        "medium": 400.0,
+        "high": 600.0
+      },
+      "liquid": {
+        "low": 50.0,
+        "medium": 200.0,
+        "high": 300.0
+      },
+      "risk_direction": "higher_is_worse",
+      "daily_reference_value": 2000.0,
+      "health_concern": "Primary dietary risk factor for essential hypertension, arterial stiffness, coronary disease, and stroke."
+    },
+    "salt": {
+      "nutrient_name": "Salt Equivalent (NaCl)",
+      "unit": "g",
+      "solid": {
+        "low": 0.3,
+        "medium": 1.0,
+        "high": 1.5
+      },
+      "liquid": {
+        "low": 0.15,
+        "medium": 0.5,
+        "high": 0.75
+      },
+      "risk_direction": "higher_is_worse",
+      "daily_reference_value": 5.0,
+      "health_concern": "Directly correlates with high fluid retention and blood pressure surges."
+    },
+    "total_fat": {
+      "nutrient_name": "Total Fat",
+      "unit": "g",
+      "solid": {
+        "low": 3.0,
+        "medium": 17.5,
+        "high": 25.0
+      },
+      "liquid": {
+        "low": 1.5,
+        "medium": 8.0,
+        "high": 12.0
+      },
+      "risk_direction": "higher_is_worse",
+      "daily_reference_value": 67.0,
+      "health_concern": "High energy density (9 kcal/g); excessive intake contributes to caloric surplus and obesity."
+    },
+    "saturated_fat": {
+      "nutrient_name": "Saturated Fat",
+      "unit": "g",
+      "solid": {
+        "low": 1.5,
+        "medium": 5.0,
+        "high": 8.0
+      },
+      "liquid": {
+        "low": 0.75,
+        "medium": 2.5,
+        "high": 4.0
+      },
+      "risk_direction": "higher_is_worse",
+      "daily_reference_value": 20.0,
+      "health_concern": "Increases hepatic synthesis of low-density lipoprotein (LDL) cholesterol, accelerating atherogenesis."
+    },
+    "trans_fat": {
+      "nutrient_name": "Trans Fatty Acids",
+      "unit": "g",
+      "solid": {
+        "low": 0.0,
+        "medium": 0.1,
+        "high": 0.2
+      },
+      "liquid": {
+        "low": 0.0,
+        "medium": 0.05,
+        "high": 0.1
+      },
+      "risk_direction": "higher_is_worse",
+      "daily_reference_value": 2.2,
+      "health_concern": "Most harmful dietary lipid: raises LDL while depressing protective HDL; promotes systemic vascular inflammation."
+    },
+    "energy": {
+      "nutrient_name": "Energy (Calories)",
+      "unit": "kcal",
+      "solid": {
+        "low": 100.0,
+        "medium": 300.0,
+        "high": 420.0
+      },
+      "liquid": {
+        "low": 30.0,
+        "medium": 70.0,
+        "high": 120.0
+      },
+      "risk_direction": "higher_is_worse",
+      "daily_reference_value": 2000.0,
+      "health_concern": "High caloric density without satiety fuels positive energy balance and chronic weight gain."
+    },
+    "dietary_fiber": {
+      "nutrient_name": "Dietary Fiber",
+      "unit": "g",
+      "solid": {
+        "low": 3.0,
+        "medium": 6.0,
+        "high": 8.0
+      },
+      "liquid": {
+        "low": 1.5,
+        "medium": 3.0,
+        "high": 4.0
+      },
+      "risk_direction": "higher_is_better",
+      "daily_reference_value": 30.0,
+      "health_concern": "Low fiber content compromises gut microbiome diversity, elevates postprandial glycemic spikes, and impairs bowel motility."
+    },
+    "protein": {
+      "nutrient_name": "Protein",
+      "unit": "g",
+      "solid": {
+        "low": 5.0,
+        "medium": 10.0,
+        "high": 15.0
+      },
+      "liquid": {
+        "low": 2.5,
+        "medium": 5.0,
+        "high": 7.5
+      },
+      "risk_direction": "higher_is_better",
+      "daily_reference_value": 50.0,
+      "health_concern": "Adequate protein provides essential amino acids for tissue maintenance and satiety."
+    }
+  }
+}
+

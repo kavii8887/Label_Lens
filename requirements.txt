@@ -1,0 +1,33 @@
+# LabelLens - AI Powered Food Label Auditor
+# Comprehensive Dependencies (Part 1 - Part 8)
+
+# Web Application & Interactive Dashboard (Part 1 & Part 8)
+streamlit>=1.32.0
+pandas>=2.0.0
+
+# Computer Vision & Image Preprocessing (Part 2)
+opencv-python>=4.8.0
+pillow>=10.2.0
+numpy>=1.24.3,<2.0.0
+
+# Deep Learning & OCR Engine (Part 1)
+paddlepaddle==2.6.2
+paddleocr==2.8.1
+
+# FSSAI Knowledge Base & RAG Vector Database (Part 4 & Part 5)
+chromadb>=0.4.22
+sentence-transformers>=2.2.2
+pymupdf>=1.24.0
+pymupdf4llm>=0.0.17
+pypdf>=4.0.0
+tqdm>=4.65.0
+
+# AI Compliance Engine & Structured Validation (Part 6)
+pydantic>=2.0.0
+requests>=2.28.0
+
+# PDF Report Generation & Document Engineering (Part 8)
+reportlab>=4.0.0
+
+# Regulatory Complaint, Email & WhatsApp Integration (Part 9)
+python-dotenv>=1.0.0
